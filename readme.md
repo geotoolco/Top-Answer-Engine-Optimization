@@ -171,6 +171,7 @@ These are the places where practitioners share what is working, debate strategie
 - [GEO Conference Community](https://www.geo-conference.com/) - The community around the first dedicated Generative Engine Optimization conference, held in Austin and San Francisco. The most focused in-person and online AEO network available right now.
 - [Quora: AEO & AI Search](https://www.quora.com/Is-Answer-Engine-optimization-AEO-the-future-of-SEO-in-2025) - Active question threads on AEO strategy with answers from practitioners across marketing, SEO, and AI.
 - [Hacker News](https://news.ycombinator.com/) - One of the most cited tech forums in ChatGPT and Perplexity responses. Technical AEO strategy threads regularly surface here, and building a presence on HN is itself a legitimate AEO tactic.
+- [The GEO Community](https://thegeocommunity.com/) - Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ---
 
@@ -261,6 +262,7 @@ If you prefer to get updates delivered to you rather than having to go looking f
 - [The AI SEO Brief](https://theaiseobrief.com/) - A curated weekly digest of AEO/GEO news and strategy insights.
 - [Growth Memo](https://www.growth-memo.com/) - Kevin Indig's in-depth AI search analysis. One of the most data-rich independent newsletters on LLM citation behavior.
 - [Search Engine Land Newsletter](https://searchengineland.com/newsletter) - A daily news digest covering AI Overviews, LLM search updates, and AEO practitioner guides.
+- [AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) - LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 
 ---
 
