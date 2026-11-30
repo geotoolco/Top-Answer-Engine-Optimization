@@ -26,6 +26,7 @@ One of the most cited tech forums in ChatGPT and Perplexity responses. Technical
 | [Search Engine Land](https://searchengineland.com/) | Editorial comments and practitioner discussions on the publication that broke most major AEO stories |
 | [LinkedIn AEO Groups](https://www.linkedin.com/search/results/groups/?keywords=answer+engine+optimization) | Professional discussions; search "AEO" and "GEO" for active groups |
 | [Quora: AEO & AI Search](https://www.quora.com/Is-Answer-Engine-optimization-AEO-the-future-of-SEO-in-2025) | Active practitioner Q&A threads on AEO strategy |
+| [The GEO Community](https://thegeocommunity.com/) | Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments. |
 
 ---
 
