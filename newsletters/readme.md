@@ -23,6 +23,7 @@ LinkedIn newsletter dedicated to GEO and AEO trends, tools, and platform updates
 |---|---|
 | [SEO for AI Newsletter](https://www.seoforai.io/newsletter) | AI search optimization developments and practitioner experiments |
 | [The AI SEO Brief](https://theaiseobrief.com/) | Curated weekly digest of AEO/GEO news and strategy |
+| [AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) | LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources. |
 
 ---
 
