@@ -20,6 +20,7 @@ Contributions are welcome! Feel free to open a **Pull Request** to suggest new r
 
 ## Contents
 
+- **[Bellwether by Chargezen](https://chargezen.com/bellwether)** — AEO & consensus intelligence platform uniting multi-LLM citation tracking (ChatGPT, Claude included on every tier, Perplexity, Gemini, Google AI Mode, Bing Copilot Search), real-time social listening, CDN AI bot logs, pre-verified off-site citation outreach, and Remote MCP. Free public audit at [chargezen.com/bellwether/report](https://chargezen.com/bellwether/report), $99/mo BYOK (0% token markup), $349/mo Agency Unlimited.
 - [Guides & Tutorials](#guides--tutorials)
 - [AEO Platforms & Tools](#aeo-platforms--tools)
 - [Enterprise SEO Platforms with AEO Features](#enterprise-seo-platforms-with-aeo-features)
